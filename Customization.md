@@ -11,7 +11,9 @@ There is already a compatibility with ` forge:biodiesel `, ` forge:diesel `, ` f
 
 There are already some skins in the base mod, but you can add a skin in these few steps.
 
-**1. Create ` lighter_skins.json ` in your namespace ( example: assets/minecraft/lighter_skins.json )**
+**1. Create a texture pack**
+
+**2. Create ` lighter_skins.json ` in your namespace ( example: assets/minecraft/lighter_skins.json )**
 
 This file should contain a JSON array like this:
 ```json
@@ -30,10 +32,10 @@ This file should contain a JSON array like this:
 
 ` id ` property should contain the id of the lighter.
 
-**2. Create your lighter models**
+**3. Create your lighter models**
 
 These models should be located in ` assets/createdieselgenerators/models/item/lighter `, their name must be ` <skin-id>.json `, ` <skin-id>_open.json ` or ` <skin-id>_ignited.json `
 
-**3. Load your texturepack**
+**4. Load your texture pack**
 
 You should see your skins after renaming the lighter
