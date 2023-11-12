@@ -13,7 +13,7 @@ There are already some skins in the base mod, but you can add a skin in these fe
 
 **1. Create a texture pack**
 
-**2. Create ` lighter_skins.json ` in your namespace ( example: assets/minecraft/lighter_skins.json )**
+**2. Create ` lighter_skins.json ` in your namespace ( example: assets/createdieselgenerators/lighter_skins.json )**
 
 This file should contain a JSON array like this:
 ```json
