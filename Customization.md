@@ -1,11 +1,43 @@
 ### Adding Custom Fuel Types
 
-There is already a compatibility with ` forge:biodiesel `, ` forge:diesel `, ` forge:fuel `, ` forge:gasoline `, ` forge:plantoil ` and ` forge:ethanol `, but you can add your own fuel types with a tag:
-` createdieselgenerators:diesel_engine_fuel_[slow/fast]_[strong/weak]_[slow/fast]_burn `
+There is already a compatibility with most fuels that use forge tags, but you can add your own fuel types
 
-**Examples**
-- Fast, Weak Fuel with Fast Burn ` createdieselgenerators:diesel_engine_fuel_fast_weak_fast_burn `
-- Slow, Strong Fuel with Slow Burn ` createdieselgenerators:diesel_engine_fuel_slow_strong_slow_burn `
+**1. Create a data pack**
+
+**2. Add a `data/namespace/diesel_engine_fuel_types` directory**
+
+**3. Add a JSON file that looks like this**
+
+```json
+{
+  "fluid": "#forge:diesel",
+  "sound_speed": 1,
+  "normal": {
+    "speed": 96.0,
+    "strength": 2048.0,
+    "burn_rate": 2
+  },
+  "modular": {
+    "speed": 96.0,
+    "strength": 3072.0,
+    "burn_rate": 2
+  },
+  "huge": {
+    "speed": 128.0,
+    "strength": 4096.0,
+    "burn_rate": 2
+  }
+}
+```
+`fluid` property contains the tag of a fluid ( starting with '#' example: #forge:gasoline ) or a fluid ( example: minecraft:lava )
+
+`sound_speed` property contains the numbers of tick between the piston sounds
+
+`normal` property contains the fuel stats for a normal diesel engine
+
+`modular` property contains the fuel stats for a modular diesel engine
+
+`huge` property contains the fuel stats for a huge diesel engine
 
 ### Adding Custom Lighter Skins
 
