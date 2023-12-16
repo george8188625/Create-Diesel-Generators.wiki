@@ -1,5 +1,11 @@
 ### Adding Custom Fuel Types
 
+
+> **Note**
+>
+> That system is only supported from version ` 1.2e `
+
+
 There is already a compatibility with most fuels that use forge tags, but you can add your own fuel types
 
 **1. Create a data pack**
