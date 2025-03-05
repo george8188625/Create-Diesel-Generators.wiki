@@ -79,4 +79,4 @@ These models should be located in ` assets/createdieselgenerators/models/item/li
 You should see your skins after renaming the lighter
 
 ### Customizing Pumpjack Outputs And Blocks
-Configure pumpjack output fluid by giving the fluid the createdieselgenerators:pumpjack_output Biomes can be denied from having oil by the createdieselgenerators:deny_oil_biomes tag or have an increased amount of oil by the createdieselgenerators:oil_biomes tag. There is even more stuff to configure in the config of this mod.
+Configure pumpjack output fluid by giving the fluid the `createdieselgenerators:pumpjack_output` Biomes can be denied from having oil by the `createdieselgenerators:deny_oil_biomes` tag or have an increased amount of oil by the `createdieselgenerators:oil_biomes` tag. There are even more things to configure in the config.
