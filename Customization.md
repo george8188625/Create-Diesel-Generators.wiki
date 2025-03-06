@@ -1,3 +1,7 @@
+### KubeJS compat
+
+To see the KubeJS compat docs, go [here](https://github.com/george8188625/Create-Diesel-Generators/wiki/KubeJS-Compat)
+
 ### Adding Custom Fuel Types
 
 
