@@ -5,9 +5,9 @@
 ### Lighter skins `client_scripts`
 Textures should be in the following places:
 
-- `assets/kubejs/textures/item/lighter/<lighter_name>`
-- `assets/kubejs/textures/item/lighter/<lighter_name>_open`
-- `assets/kubejs/textures/item/lighter/<lighter_name>_ingnited`
+- `assets/kubejs/textures/item/lighter/<lighter_id>`
+- `assets/kubejs/textures/item/lighter/<lighter_id>_open`
+- `assets/kubejs/textures/item/lighter/<lighter_id>_ingnited`
 ```js
 CDGEvents.lighterSkins((event) => {
     // removes a lighter skin
@@ -18,6 +18,14 @@ CDGEvents.lighterSkins((event) => {
     event.create("pizza", "pizza lighter");
 });
 ```
+event.remove(`id`, `name`);
+
+event.create(`id`, `name`);
+
+`id` - the skins identifier, used to id skins and models
+
+`name` - the name that the lighter has to be renamed to, to have this skin
+
 
 ### Custom oil chunk generation `server_scripts`
 ```js
