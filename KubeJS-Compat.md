@@ -33,7 +33,12 @@ CDGEvents.oilAmount((event) => {
     let x = event.chunkPos.x;
     let z = event.chunkPos.z;
     let seed = event.seed;
-    let biomes = event.biomes
+    let biomes = event.biomes;
+
+    for (let i = 0; i < biomes.length; i++) {
+        let biome = biomes[i];
+        // biome: minecraft:plains etc
+    }
     // biomes is a list of strings
 
     // (any random number generation must be based on the seed)
