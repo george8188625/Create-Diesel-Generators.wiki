@@ -63,7 +63,7 @@ CDGEvents.fuelTypes((event) => {
 
 ### Custom mold types `startup_scripts`
 Textures should be placed in the following location
-- `assets/kubejs/textures/item/molds/<mold_name>`
+- `assets/kubejs/textures/item/mold/<mold_name>`
 ```js
 CDGEvents.molds((event) => {
     // adds a wheel mold
