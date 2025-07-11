@@ -14,10 +14,37 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 
 **1. Create a data pack**
 
-**2. Add a `data/namespace/diesel_engine_fuel_types` directory**
+**2. Add a `data/namespace/diesel_engine_fuel_types` ( versions `1.2e` - `1.3.2` ) or `data/namespace/createdieselgenerators/fuel_type` ( versions `1.3.3+` ) directory**
 
 **3. Add a JSON file that looks like this**
 
+**versions** `1.3.3+`:
+```json
+{
+  "fluid": "#forge:diesel",
+  "normal": {
+    "speed": 96.0,
+    "strength": 6144.0,
+    "burn_rate": 0.05
+  },
+  "modular": {
+    "speed": 96.0,
+    "strength": 8192.0,
+    "burn_rate": 0.05
+  },
+  "huge": {
+    "speed": 224.0,
+    "strength": 16384.0,
+    "burn_rate": 0.05
+  },
+  "sound_pitch": 0.9,
+  "burner_multiplier": 0.6
+}
+```
+
+`sound_pitch` property contains the pitch of the sound made by engines ( versions: `1.3.3+` )
+
+**versions** `1.2e` - `1.3.2`:
 ```json
 {
   "fluid": "#forge:diesel",
@@ -37,17 +64,26 @@ There is already a compatibility with most fuels that use forge tags, but you ca
     "strength": 4096.0,
     "burn_rate": 2
   }
+  "burner_multiplier": 0.6
 }
 ```
-`fluid` property contains the tag of a fluid ( starting with '#' example: #forge:gasoline ) or a fluid ( example: minecraft:lava )
+`fluid` property contains the tag of a fluid ( starting with '#' example: `#forge:gasoline` ) or a fluid ( example: `minecraft:lava` )
 
-`sound_speed` property contains the numbers of tick between the piston sounds
+`sound_speed` property contains the numbers of tick between the piston sounds ( versions `1.2e` - `1.3.2` )
 
 `normal` property contains the fuel stats for a normal diesel engine
+
+`speed` property contains the speed for an engine for this fuel type
+
+`strength` property contains the stress capacity for an engine for this fuel type
+
+`burn_rate` property contains the burn rate for an engine for this fuel type in `mB/s` ( versions `1.2e` - `1.3.2` ) or `mB/t` ( versions `1.3.3+` )
 
 `modular` property contains the fuel stats for a modular diesel engine
 
 `huge` property contains the fuel stats for a huge diesel engine
+
+`burner_multiplier` property contains the strength of this fuel used in a burner (`0` - doesn't work in a burner, `1` - normal strength, `>1` - stronger  than normal)
 
 ### Adding Custom Lighter Skins
 
