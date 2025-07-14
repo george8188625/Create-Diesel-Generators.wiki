@@ -1,4 +1,9 @@
 Welcome to the Create: Diesel Generators wiki!
 
-**About the curseforge incident**
-This addon was first uploaded June 2nd, "Create Diesel and Oil Generators" (malware) was uploaded the next day with stolen description and images.
+### For Developers:
+- [Customization](https://github.com/george8188625/Create-Diesel-Generators/wiki/Customization)
+- [Customization with KubeJS](https://github.com/george8188625/Create-Diesel-Generators/wiki/KubeJS-Compat)
+
+### For Users:
+- [Oil Chunks](https://github.com/george8188625/Create-Diesel-Generators/wiki/Oil-Chunks)
+
