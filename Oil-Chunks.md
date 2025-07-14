@@ -8,6 +8,8 @@
 
 By default, every chunk in the world may contain oil, the amount is determined through procedural generation, combined with biome influence.
 
+Oil chunks will generate on existing worlds.
+
 
 ### **Oil Ranges:**
 - **Normal Biomes:** 4,000B - 14,218B
