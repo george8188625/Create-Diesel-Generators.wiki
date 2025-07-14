@@ -1,6 +1,6 @@
 > NOTE:
 >
-> KubeJS compat will only work in versions 1.3 or above
+> KubeJS compat will only work in versions ` 1.3 ` or above.
 
 ### Lighter skins `client_scripts`
 Textures should be in the following places:
@@ -49,6 +49,11 @@ CDGEvents.oilAmount((event) => {
 ```
 
 ### Fuel types `server_scripts`
+> NOTE:
+>
+> This is unavailable on versions ` 1.3.3+ ` yet. Use datapacks instead.
+
+**versions:** ` 1.3 ` - ` 1.3.2 `
 ```js
 CDGEvents.fuelTypes((event) => {
     // removes diesel from valid fuels
