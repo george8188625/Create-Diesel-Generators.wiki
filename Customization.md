@@ -14,7 +14,11 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 
 **1. Create a data pack**
 
-**2. Add a `data/namespace/diesel_engine_fuel_types` ( versions `1.2e` - `1.3.2` ) or `data/namespace/createdieselgenerators/fuel_type` ( versions `1.3.3+` ) directory**
+**2. Add a `data/<namespace>/diesel_engine_fuel_types` ( versions `1.2e` - `1.3.2` ) or `data/<namespace>/createdieselgenerators/fuel_type` ( versions `1.3.3+` ) directory**
+
+> **Note**
+>
+> after 1.3.3, the directory that the fuels are in isn't `data/createdieselgenerators/fuel_type`, it is `data/<namespace>/createdieselgenerators/fuel_type`. for example: `data/createdieselgenerators/createdieselgenerators/fuel_type` or `data/examplepack/createdieselgenerators/fuel_type`
 
 **3. Add a JSON file that looks like this**
 
