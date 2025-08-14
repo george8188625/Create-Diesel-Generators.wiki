@@ -1,6 +1,6 @@
 **Oil Chunks** are chunks that contain underground **Crude Oil** deposits, available for extraction by **Pumpjacks**.
 
-> NOTE:
+> [!NOTE]
 >
 > the following information is applies to versions `1.3.3+`
 
