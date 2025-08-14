@@ -5,7 +5,7 @@ To see the KubeJS compat docs, go [here](https://github.com/george8188625/Create
 ### Adding Custom Fuel Types
 
 
-> **Note**
+> [!NOTE]
 >
 > That system is only supported from version ` 1.2e `
 
@@ -16,7 +16,7 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 
 **2. Add a `data/<namespace>/diesel_engine_fuel_types` ( versions `1.2e` - `1.3.2` ) or `data/<namespace>/createdieselgenerators/fuel_type` ( versions `1.3.3+` ) directory**
 
-> **Note**
+> [!NOTE]
 >
 > after 1.3.3, the directory that the fuels are in isn't `data/createdieselgenerators/fuel_type`, it is `data/<namespace>/createdieselgenerators/fuel_type`. for example: `data/createdieselgenerators/createdieselgenerators/fuel_type` or `data/examplepack/createdieselgenerators/fuel_type`
 
