@@ -1,4 +1,4 @@
-> NOTE:
+> [!NOTE]
 >
 > KubeJS compat will only work in versions ` 1.3 ` or above.
 
@@ -49,7 +49,7 @@ CDGEvents.oilAmount((event) => {
 ```
 
 ### Fuel types `server_scripts`
-> NOTE:
+> [!WARNING]
 >
 > This is unavailable on versions ` 1.3.3+ ` yet. Use datapacks instead.
 
