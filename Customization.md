@@ -14,11 +14,7 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 
 **1. Create a data pack**
 
-**2. Add a `data/<namespace>/diesel_engine_fuel_types` ( versions `1.2e` - `1.3.2` ) or `data/<namespace>/createdieselgenerators/fuel_type` ( versions `1.3.3+` ) directory**
-
-> [!NOTE]
->
-> after 1.3.3, the directory that the fuels are in isn't `data/createdieselgenerators/fuel_type`, it is `data/<namespace>/createdieselgenerators/fuel_type`. for example: `data/createdieselgenerators/createdieselgenerators/fuel_type` or `data/examplepack/createdieselgenerators/fuel_type`
+**2. Create a `data/<namespace>/createdieselgenerators/fuel_type` directory**
 
 **3. Add a JSON file that looks like this**
 
@@ -46,34 +42,9 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 }
 ```
 
-`sound_pitch` property contains the pitch of the sound made by engines ( versions: `1.3.3+` )
+`sound_pitch` property contains the pitch of the sound made by engines
 
-**versions** `1.2e` - `1.3.2`:
-```json
-{
-  "fluid": "#forge:diesel",
-  "sound_speed": 1,
-  "normal": {
-    "speed": 96.0,
-    "strength": 2048.0,
-    "burn_rate": 2
-  },
-  "modular": {
-    "speed": 96.0,
-    "strength": 3072.0,
-    "burn_rate": 2
-  },
-  "huge": {
-    "speed": 128.0,
-    "strength": 4096.0,
-    "burn_rate": 2
-  }
-  "burner_multiplier": 0.6
-}
-```
-`fluid` property contains the tag of a fluid ( starting with '#' example: `#forge:gasoline` ) or a fluid ( example: `minecraft:lava` )
-
-`sound_speed` property contains the numbers of tick between the piston sounds ( versions `1.2e` - `1.3.2` )
+`fluid` property contains the tag of a fluid (starting with '#' example: `#forge:gasoline`) or a fluid ( example: `minecraft:lava` )
 
 `normal` property contains the fuel stats for a normal diesel engine
 
@@ -81,7 +52,7 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 
 `strength` property contains the stress capacity for an engine for this fuel type
 
-`burn_rate` property contains the burn rate for an engine for this fuel type in `mB/s` ( versions `1.2e` - `1.3.2` ) or `mB/t` ( versions `1.3.3+` )
+`burn_rate` property contains the burn rate for an engine for this fuel type in `mB/t`
 
 `modular` property contains the fuel stats for a modular diesel engine
 
