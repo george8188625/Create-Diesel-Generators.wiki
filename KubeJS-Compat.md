@@ -48,24 +48,6 @@ CDGEvents.oilAmount((event) => {
 });
 ```
 
-### Fuel types `server_scripts`
-> [!WARNING]
->
-> This is unavailable on versions ` 1.3.3+ ` yet. Use datapacks instead.
-
-**versions:** ` 1.3 ` - ` 1.3.2 `
-```js
-CDGEvents.fuelTypes((event) => {
-    // removes diesel from valid fuels
-    event.remove("#forge:diesel")
-    // adds lava to valid fuels
-    event.add("minecraft:lava").normalSpeed(64).normalStrength(1024).normalBurn(1)
-                                .modularSpeed(64).modularStrength(1024).normalBurn(1)
-                                .hugeSpeed(64).hugeStrength(1024).normalBurn(1)
-                                .soundSpeed(4).burnerStrength(1).build();
-});
-```
-
 ### Custom mold types `startup_scripts`
 Textures should be placed in the following location
 - `assets/kubejs/textures/item/mold/<mold_name>`
