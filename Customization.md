@@ -4,13 +4,11 @@ To see the KubeJS compat docs, go [here](https://github.com/george8188625/Create
 
 ### Adding Custom Fuel Types
 
-
 > [!NOTE]
 >
-> That system is only supported from version ` 1.2e `
+> That system is only supported from version ` 1.3.3 `
 
-
-There is already a compatibility with most fuels that use forge tags, but you can add your own fuel types
+There is already a compatibility with most fuels that use common tags, but you can add your own fuel types
 
 **1. Create a data pack**
 
@@ -18,10 +16,9 @@ There is already a compatibility with most fuels that use forge tags, but you ca
 
 **3. Add a JSON file that looks like this**
 
-**versions** `1.3.3+`:
 ```json
 {
-  "fluid": "#forge:diesel",
+  "fluid": "#c:diesel",
   "normal": {
     "speed": 96.0,
     "strength": 6144.0,
@@ -94,4 +91,8 @@ These models should be located in ` assets/createdieselgenerators/models/item/li
 You should see your skins after renaming the lighter
 
 ### Customizing Pumpjack Outputs And Blocks
-Configure pumpjack output fluid by giving the fluid the `createdieselgenerators:pumpjack_output` Biomes can be denied from having oil by the `createdieselgenerators:deny_oil_biomes` tag or have an increased amount of oil by the `createdieselgenerators:oil_biomes` tag. There are even more things to configure in the config.
+1. `createdieselgenerators:pumpjack_output` fluid tag - defines the pumpjack output. Crude oil by default
+2. `createdieselgenerators:deny_oil_biomes` biome tag - biomes tagged with that tag cannot have oil
+3. `createdieselgenerators:oil_biomes`biome tag - biomes with this tag have even more oil
+
+There are even more things to configure in the config.
