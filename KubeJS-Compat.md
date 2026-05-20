@@ -54,7 +54,6 @@ Textures should be placed in the following location
 ```js
 CDGEvents.molds((event) => {
     // adds a wheel mold
-    // before 1.3.1, remove the last parameter
     event.create("wheel", "Wheel Mold");
 })
 ```
