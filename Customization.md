@@ -94,5 +94,6 @@ You should see your skins after renaming the lighter
 1. `createdieselgenerators:pumpjack_output` fluid tag - defines the pumpjack output. Crude oil by default
 2. `createdieselgenerators:deny_oil_biomes` biome tag - biomes tagged with that tag cannot have oil
 3. `createdieselgenerators:oil_biomes`biome tag - biomes with this tag have even more oil
-
+4. `createdieselgenerators:oil_deposit` block tag - blocks that act as an oil deposit (bedrock by default)
+5. `createdieselgenerators:pumpjack_pipe` block tag - blocks that can be used as a pipe for pumpjacks
 There are even more things to configure in the config.
